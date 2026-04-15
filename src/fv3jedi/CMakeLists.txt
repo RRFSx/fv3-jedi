@@ -34,6 +34,8 @@ list( APPEND fv3jedi_src_files
   Increment/Increment.interface.h
   Increment/fv3jedi_increment_interface_mod.F90
   Increment/fv3jedi_increment_mod.F90
+  IO/FV3Restart/module_fv3lam_stats.f90
+  IO/FV3Restart/module_mpi_arrange.f90
   IO/FV3Restart/fv3jedi_io_fms2_mod.f90
   IO/FV3Restart/IOFms.cc
   IO/FV3Restart/IOFms.h
@@ -289,7 +291,7 @@ if( FV3_FORECAST_MODEL MATCHES "UFS" )
   target_link_libraries( fv3jedi PUBLIC NetCDF::NetCDF_C NetCDF::NetCDF_Fortran)
   target_link_libraries( fv3jedi PUBLIC nemsio::nemsio)
   target_link_libraries( fv3jedi PUBLIC w3emc::w3emc_d)
-  target_link_libraries( fv3jedi PUBLIC ip::ip_d)
+  target_link_libraries( fv3jedi PUBLIC sp::sp_d)
   target_link_libraries( fv3jedi PUBLIC bacio::bacio_4)
   target_link_libraries( fv3jedi PUBLIC FMS::fms_r8)
   target_link_libraries( fv3jedi PUBLIC ESMF)
